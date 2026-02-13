@@ -1,0 +1,8 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+
+TEST 1: Write 1..5, then read 5 (expect 1..5)
+Read: 1 (expected 1)
+Read: 2 (expected 2)
+Read: 3 (expected 3)
+Read: 4 (expected 4)

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Jan  1 15:24:57 2026
+# Process ID: 66776
+# Current directory: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q3/Q3.runs/synth_1
+# Command line: vivado.exe -log FIFO_TwoStack.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FIFO_TwoStack.tcl
+# Log file: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q3/Q3.runs/synth_1/FIFO_TwoStack.vds
+# Journal file: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q3/Q3.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source FIFO_TwoStack.tcl -notrace

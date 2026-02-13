@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/beta/OneDrive/Desktop/HW2/HW2.srcs/sources_1/new/up_counter_4bit_always.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_counter_4bit_always
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/beta/OneDrive/Desktop/HW2/HW2.srcs/sim_1/new/tb_partc_up_counter_4bit_always.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_partc_up_counter_4bit_always

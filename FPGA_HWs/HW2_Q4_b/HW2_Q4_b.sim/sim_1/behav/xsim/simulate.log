@@ -1,0 +1,24 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+t=5000  rst=1  x_in=0  y_out=x
+t=15000  rst=1  x_in=0  y_out=0
+t=25000  rst=0  x_in=1  y_out=0
+t=35000  rst=0  x_in=2  y_out=0
+t=45000  rst=0  x_in=3  y_out=0
+t=55000  rst=0  x_in=4  y_out=3
+t=65000  rst=0  x_in=0  y_out=9
+t=75000  rst=0  x_in=-1  y_out=15
+t=85000  rst=0  x_in=2  y_out=21
+t=95000  rst=0  x_in=1  y_out=12
+t=105000  rst=0  x_in=5  y_out=-3
+t=115000  rst=0  x_in=0  y_out=3
+t=125000  rst=0  x_in=1  y_out=9
+t=135000  rst=0  x_in=-2  y_out=18
+t=145000  rst=0  x_in=-2  y_out=15
+t=155000  rst=0  x_in=-2  y_out=3
+t=165000  rst=0  x_in=-2  y_out=-3
+t=175000  rst=0  x_in=-2  y_out=-12
+t=185000  rst=0  x_in=-2  y_out=-12
+t=195000  rst=0  x_in=-2  y_out=-12
+t=205000  rst=0  x_in=-2  y_out=-12
+$finish called at time : 210 ns : File "C:/Users/beta/OneDrive/Desktop/HW2_Q4_b/HW2_Q4_b.srcs/sim_1/new/tb_fir_high_throughput.v" Line 69

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7vx485tffg1157-1" LaunchTime="1767269223">
+  <File Type="ROUTE-PWR" Name="ButtonController_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="ButtonController.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="ButtonController_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="ButtonController_reports.tcl"/>
+  <File Type="BITSTR-MSK" Name="ButtonController.msk"/>
+  <File Type="ROUTE-CLK" Name="ButtonController_clock_utilization_routed.rpt"/>
+  <File Type="RDI-RDI" Name="ButtonController.vdi"/>
+  <File Type="BG-BIT" Name="ButtonController.bit"/>
+  <File Type="BG-DRC" Name="ButtonController.drc"/>
+  <File Type="BG-BGN" Name="ButtonController.bgn"/>
+  <File Type="BG-BIN" Name="ButtonController.bin"/>
+  <File Type="BITSTR-RBT" Name="ButtonController.rbt"/>
+  <File Type="BITSTR-NKY" Name="ButtonController.nky"/>
+  <File Type="BITSTR-BMM" Name="ButtonController_bd.bmm"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="ButtonController_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-MMI" Name="ButtonController.mmi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="ButtonController_methodology_drc_routed.pb"/>
+  <File Type="BITSTR-SYSDEF" Name="ButtonController.sysdef"/>
+  <File Type="ROUTE-DRC-RPX" Name="ButtonController_drc_routed.rpx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="ButtonController.ltx"/>
+  <File Type="RCFI_FILE" Name="ButtonController.rcfi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="OPT-DRC" Name="ButtonController_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="ButtonController.hwdef"/>
+  <File Type="PLACE-IO" Name="ButtonController_io_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="ButtonController_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="ButtonController_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="ButtonController_control_sets_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="ButtonController_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-DRC" Name="ButtonController_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="ButtonController_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="ButtonController_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="ButtonController_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="ButtonController_route_status.pb"/>
+  <File Type="ROUTE-DCP" Name="ButtonController_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="ButtonController_routed_error.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="ButtonController_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="ButtonController_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="ButtonController_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="ButtonController_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW" Name="ButtonController_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="ButtonController_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="ButtonController_bus_skew_routed.rpx"/>
+  <File Type="OPT-DCP" Name="ButtonController_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="ButtonController_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="ButtonController_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="ButtonController_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="ButtonController_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="ButtonController_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="ButtonController_postroute_physopt_bb.dcp"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="ButtonController_methodology_drc_routed.rpx"/>
+  <File Type="PDI-FILE" Name="ButtonController.pdi"/>
+  <File Type="CFI_FILE" Name="ButtonController.cfi"/>
+  <File Type="RNPI_FILE" Name="ButtonController.rnpi"/>
+  <File Type="NPI_FILE" Name="ButtonController.npi"/>
+  <File Type="RBD_FILE" Name="ButtonController.rbd"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/ButtonController.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="ButtonController"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+</GenRun>

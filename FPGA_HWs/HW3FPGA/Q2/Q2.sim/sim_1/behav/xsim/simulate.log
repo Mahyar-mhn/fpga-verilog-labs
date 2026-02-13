@@ -1,0 +1,30 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+
+TEST 1: div8 = 0 (CE every clock)
+cycle=1  CE=0
+cycle=2  CE=1
+cycle=3  CE=1
+cycle=4  CE=1
+cycle=5  CE=1
+cycle=6  CE=1
+cycle=7  CE=1
+cycle=8  CE=1
+cycle=9  CE=1
+cycle=10  CE=1
+
+TEST 2: div8 = 3 (CE every 4 clocks)
+cycle=4  CE=1  (pulse #1)
+cycle=8  CE=1  (pulse #2)
+cycle=12  CE=1  (pulse #3)
+cycle=16  CE=1  (pulse #4)
+cycle=20  CE=1  (pulse #5)
+
+TEST 3: div8 = 7 (CE every 8 clocks)
+cycle=8  CE=1  (pulse #1)
+cycle=16  CE=1  (pulse #2)
+cycle=24  CE=1  (pulse #3)
+cycle=32  CE=1  (pulse #4)
+cycle=40  CE=1  (pulse #5)
+
+TEST 4: div8 = 255 (CE every 256 clocks)

@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_adjustable_speed_counter_behav/xsimk.exe -simmode gui -wdb tb_adjustable_speed_counter_behav.wdb -simrunnum 0 -socket 13862
+Design successfully loaded
+Design Loading Memory Usage: 8584 KB (Peak: 8584 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 9340 KB (Peak: 9340 KB)
+Simulation CPU Usage: 31 ms

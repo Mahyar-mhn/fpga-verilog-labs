@@ -1,0 +1,1 @@
+-wto "b664a231d9a94c04ba6391f01c2dc8e2" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_ce_divider_1to256_behav" "xil_defaultlib.tb_ce_divider_1to256" "xil_defaultlib.glbl" -log "elaborate.log" 

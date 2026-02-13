@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7vx485tffg1157-1" LaunchTime="1767266835">
+  <File Type="ROUTE-PWR" Name="adjustable_speed_counter_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="adjustable_speed_counter.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="adjustable_speed_counter_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="adjustable_speed_counter_reports.tcl"/>
+  <File Type="BITSTR-MSK" Name="adjustable_speed_counter.msk"/>
+  <File Type="ROUTE-CLK" Name="adjustable_speed_counter_clock_utilization_routed.rpt"/>
+  <File Type="RDI-RDI" Name="adjustable_speed_counter.vdi"/>
+  <File Type="BG-BIT" Name="adjustable_speed_counter.bit"/>
+  <File Type="BG-DRC" Name="adjustable_speed_counter.drc"/>
+  <File Type="BG-BGN" Name="adjustable_speed_counter.bgn"/>
+  <File Type="BG-BIN" Name="adjustable_speed_counter.bin"/>
+  <File Type="BITSTR-RBT" Name="adjustable_speed_counter.rbt"/>
+  <File Type="BITSTR-NKY" Name="adjustable_speed_counter.nky"/>
+  <File Type="BITSTR-BMM" Name="adjustable_speed_counter_bd.bmm"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="adjustable_speed_counter_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-MMI" Name="adjustable_speed_counter.mmi"/>
+  <File Type="BITSTR-SYSDEF" Name="adjustable_speed_counter.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="adjustable_speed_counter.ltx"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="OPT-DRC" Name="adjustable_speed_counter_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="adjustable_speed_counter.hwdef"/>
+  <File Type="PLACE-IO" Name="adjustable_speed_counter_io_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="adjustable_speed_counter_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="adjustable_speed_counter_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="adjustable_speed_counter_control_sets_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="adjustable_speed_counter_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-DRC" Name="adjustable_speed_counter_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="adjustable_speed_counter_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="adjustable_speed_counter_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="adjustable_speed_counter_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="adjustable_speed_counter_route_status.pb"/>
+  <File Type="ROUTE-DCP" Name="adjustable_speed_counter_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="adjustable_speed_counter_routed_error.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="adjustable_speed_counter_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="adjustable_speed_counter_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="adjustable_speed_counter_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="adjustable_speed_counter_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW" Name="adjustable_speed_counter_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="adjustable_speed_counter_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="adjustable_speed_counter_bus_skew_routed.rpx"/>
+  <File Type="OPT-DCP" Name="adjustable_speed_counter_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="adjustable_speed_counter_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="adjustable_speed_counter_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="adjustable_speed_counter_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="adjustable_speed_counter_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="adjustable_speed_counter_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="adjustable_speed_counter_postroute_physopt_bb.dcp"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="adjustable_speed_counter_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="adjustable_speed_counter_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="adjustable_speed_counter_methodology_drc_routed.rpx"/>
+  <File Type="PDI-FILE" Name="adjustable_speed_counter.pdi"/>
+  <File Type="RCFI_FILE" Name="adjustable_speed_counter.rcfi"/>
+  <File Type="CFI_FILE" Name="adjustable_speed_counter.cfi"/>
+  <File Type="RNPI_FILE" Name="adjustable_speed_counter.rnpi"/>
+  <File Type="NPI_FILE" Name="adjustable_speed_counter.npi"/>
+  <File Type="RBD_FILE" Name="adjustable_speed_counter.rbd"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/ce_divider_1to256.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/adjustable_speed_counter.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="adjustable_speed_counter"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+</GenRun>

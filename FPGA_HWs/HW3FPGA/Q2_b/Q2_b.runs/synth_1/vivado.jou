@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Jan  1 14:56:56 2026
+# Process ID: 64180
+# Current directory: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q2_b/Q2_b.runs/synth_1
+# Command line: vivado.exe -log adjustable_speed_counter.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source adjustable_speed_counter.tcl
+# Log file: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q2_b/Q2_b.runs/synth_1/adjustable_speed_counter.vds
+# Journal file: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q2_b/Q2_b.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source adjustable_speed_counter.tcl -notrace

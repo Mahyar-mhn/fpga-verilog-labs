@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Fri Dec 26 12:24:42 2025
+# Process ID: 7336
+# Current directory: C:/Users/beta/OneDrive/Desktop/HW2_Q1/HW2_Q1.runs/impl_1
+# Command line: vivado.exe -log q1.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source q1.tcl -notrace
+# Log file: C:/Users/beta/OneDrive/Desktop/HW2_Q1/HW2_Q1.runs/impl_1/q1.vdi
+# Journal file: C:/Users/beta/OneDrive/Desktop/HW2_Q1/HW2_Q1.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source q1.tcl -notrace

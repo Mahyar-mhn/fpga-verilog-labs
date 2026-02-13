@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Feb 11 11:47:29 2026
+# Process ID: 73044
+# Current directory: D:/FPGA/FPGA_HWs/HW4_Q2/HW4_Q2.runs/synth_1
+# Command line: vivado.exe -log galois_lfsr_16bit.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source galois_lfsr_16bit.tcl
+# Log file: D:/FPGA/FPGA_HWs/HW4_Q2/HW4_Q2.runs/synth_1/galois_lfsr_16bit.vds
+# Journal file: D:/FPGA/FPGA_HWs/HW4_Q2/HW4_Q2.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source galois_lfsr_16bit.tcl -notrace

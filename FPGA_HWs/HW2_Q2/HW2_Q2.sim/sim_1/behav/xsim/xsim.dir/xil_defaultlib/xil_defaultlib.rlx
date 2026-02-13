@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+C:/Users/beta/OneDrive/Desktop/HW2_Q2/HW2_Q2.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q2/HW2_Q2.srcs/sim_1/new/tb_full_adder.v,1766740097,verilog,,,,tb_full_adder,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q2/HW2_Q2.srcs/sim_1/new/tb_ripple_adder_4bit.v,1766740545,verilog,,,,tb_ripple_adder_4bit,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q2/HW2_Q2.srcs/sources_1/new/full_adder.v,1766740051,verilog,,C:/Users/beta/OneDrive/Desktop/HW2_Q2/HW2_Q2.srcs/sources_1/new/ripple_adder_4bit.v,,full_adder,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q2/HW2_Q2.srcs/sources_1/new/ripple_adder_4bit.v,1766740479,verilog,,C:/Users/beta/OneDrive/Desktop/HW2_Q2/HW2_Q2.srcs/sim_1/new/tb_ripple_adder_4bit.v,,ripple_adder_4bit,,,,,,,,

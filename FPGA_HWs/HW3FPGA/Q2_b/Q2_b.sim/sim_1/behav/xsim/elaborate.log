@@ -1,0 +1,15 @@
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: E:/X/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 734f438312284fc9bbd60f2a676296ad --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_adjustable_speed_counter_behav xil_defaultlib.tb_adjustable_speed_counter xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.ce_divider_1to256
+Compiling module xil_defaultlib.adjustable_speed_counter
+Compiling module xil_defaultlib.tb_adjustable_speed_counter
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_adjustable_speed_counter_behav

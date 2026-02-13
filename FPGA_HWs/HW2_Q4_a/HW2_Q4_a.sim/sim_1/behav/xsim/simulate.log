@@ -1,0 +1,18 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+t=5000  rst=1  x_in=0  y_out=x
+t=15000  rst=1  x_in=0  y_out=0
+t=25000  rst=0  x_in=1  y_out=0
+t=35000  rst=0  x_in=2  y_out=3
+t=45000  rst=0  x_in=3  y_out=8
+t=55000  rst=0  x_in=4  y_out=14
+t=65000  rst=0  x_in=0  y_out=20
+t=75000  rst=0  x_in=-1  y_out=11
+t=85000  rst=0  x_in=2  y_out=1
+t=95000  rst=0  x_in=1  y_out=4
+t=105000  rst=0  x_in=1  y_out=6
+t=115000  rst=0  x_in=1  y_out=7
+t=125000  rst=0  x_in=1  y_out=6
+t=135000  rst=0  x_in=1  y_out=6
+t=145000  rst=0  x_in=1  y_out=6
+$finish called at time : 150 ns : File "C:/Users/beta/OneDrive/Desktop/HW2_Q4_a/HW2_Q4_a.srcs/sim_1/new/tb_fir_low_latency.v" Line 67

@@ -1,0 +1,11 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sim_1/new/tb_jk_ff.v,1766741736,verilog,,,,tb_jk_ff,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sim_1/new/tb_partb_up_counter_4bit_jk.v,1766742305,verilog,,,,tb_partb_up_counter_4bit_jk,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sim_1/new/tb_partc_up_counter_4bit_always.v,1766743146,verilog,,,,tb_partc_up_counter_4bit_always,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sources_1/new/jk_ff.v,1766741691,verilog,,C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sources_1/new/up_counter_4bit_jk.v,,jk_ff,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sources_1/new/up_counter_4bit_always.v,1766743053,verilog,,C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sim_1/new/tb_partc_up_counter_4bit_always.v,,up_counter_4bit_always,,,,,,,,
+C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sources_1/new/up_counter_4bit_jk.v,1766742265,verilog,,C:/Users/beta/OneDrive/Desktop/HW2_Q3/HW2_Q3.srcs/sim_1/new/tb_partb_up_counter_4bit_jk.v,,up_counter_4bit_jk,,,,,,,,

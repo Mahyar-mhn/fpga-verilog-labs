@@ -1,0 +1,1 @@
+-wto "b092ee2582aa42a3917b641a5ea6f311" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_FIFO_TwoStack_behav" "xil_defaultlib.tb_FIFO_TwoStack" "xil_defaultlib.glbl" -log "elaborate.log" 

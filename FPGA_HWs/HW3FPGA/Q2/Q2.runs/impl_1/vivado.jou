@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Jan  1 14:48:04 2026
+# Process ID: 62008
+# Current directory: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q2/Q2.runs/impl_1
+# Command line: vivado.exe -log ce_divider_1to256.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source ce_divider_1to256.tcl -notrace
+# Log file: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q2/Q2.runs/impl_1/ce_divider_1to256.vdi
+# Journal file: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q2/Q2.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source ce_divider_1to256.tcl -notrace

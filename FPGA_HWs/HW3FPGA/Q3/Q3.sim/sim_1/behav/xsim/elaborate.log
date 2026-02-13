@@ -1,0 +1,15 @@
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: E:/X/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto b092ee2582aa42a3917b641a5ea6f311 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_FIFO_TwoStack_behav xil_defaultlib.tb_FIFO_TwoStack xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.Stack(DEPTH=8)
+Compiling module xil_defaultlib.FIFO_TwoStack(DEPTH=8)
+Compiling module xil_defaultlib.tb_FIFO_TwoStack
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_FIFO_TwoStack_behav

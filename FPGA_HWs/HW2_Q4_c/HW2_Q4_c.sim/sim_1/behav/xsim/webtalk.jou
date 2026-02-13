@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Fri Dec 26 23:23:30 2025
+# Process ID: 17384
+# Current directory: C:/Users/beta/OneDrive/Desktop/HW2_Q4_c/HW2_Q4_c.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source C:/Users/beta/OneDrive/Desktop/HW2_Q4_c/HW2_Q4_c.sim/sim_1/behav/xsim/xsim.dir/tb_fir_low_area_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: C:/Users/beta/OneDrive/Desktop/HW2_Q4_c/HW2_Q4_c.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: C:/Users/beta/OneDrive/Desktop/HW2_Q4_c/HW2_Q4_c.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source C:/Users/beta/OneDrive/Desktop/HW2_Q4_c/HW2_Q4_c.sim/sim_1/behav/xsim/xsim.dir/tb_fir_low_area_behav/webtalk/xsim_webtalk.tcl -notrace

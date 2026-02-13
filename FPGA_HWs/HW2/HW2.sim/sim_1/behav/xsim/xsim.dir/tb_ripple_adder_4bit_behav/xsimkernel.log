@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_ripple_adder_4bit_behav/xsimk.exe -simmode gui -wdb tb_ripple_adder_4bit_behav.wdb -simrunnum 0 -socket 11398
+Design successfully loaded
+Design Loading Memory Usage: 7860 KB (Peak: 7860 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 8484 KB (Peak: 8484 KB)
+Simulation CPU Usage: 0 ms

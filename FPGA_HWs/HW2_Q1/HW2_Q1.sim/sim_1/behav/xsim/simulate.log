@@ -1,0 +1,15 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Time=0 | a=0 b=0 c=0 | q1=x q2=x
+Time=5000 | a=0 b=0 c=0 | q1=0 q2=0
+Time=20000 | a=1 b=0 c=1 | q1=0 q2=0
+Time=25000 | a=1 b=0 c=1 | q1=0 q2=1
+Time=30000 | a=1 b=1 c=0 | q1=0 q2=1
+Time=35000 | a=1 b=1 c=0 | q1=1 q2=1
+Time=40000 | a=0 b=1 c=1 | q1=1 q2=1
+Time=45000 | a=0 b=1 c=1 | q1=0 q2=1
+Time=50000 | a=1 b=1 c=1 | q1=0 q2=1
+Time=55000 | a=1 b=1 c=1 | q1=1 q2=1
+Time=60000 | a=0 b=0 c=1 | q1=1 q2=1
+Time=65000 | a=0 b=0 c=1 | q1=0 q2=1
+$finish called at time : 80 ns : File "C:/Users/beta/OneDrive/Desktop/HW2_Q1/HW2_Q1.srcs/sim_1/new/q1_tb.v" Line 48

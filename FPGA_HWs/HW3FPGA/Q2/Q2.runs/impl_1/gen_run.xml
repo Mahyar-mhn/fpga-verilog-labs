@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7vx485tffg1157-1" LaunchTime="1767266275">
+  <File Type="ROUTE-PWR" Name="ce_divider_1to256_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="ce_divider_1to256.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="ce_divider_1to256_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="ce_divider_1to256_reports.tcl"/>
+  <File Type="BITSTR-MSK" Name="ce_divider_1to256.msk"/>
+  <File Type="ROUTE-CLK" Name="ce_divider_1to256_clock_utilization_routed.rpt"/>
+  <File Type="RDI-RDI" Name="ce_divider_1to256.vdi"/>
+  <File Type="BG-BIT" Name="ce_divider_1to256.bit"/>
+  <File Type="BG-DRC" Name="ce_divider_1to256.drc"/>
+  <File Type="BG-BGN" Name="ce_divider_1to256.bgn"/>
+  <File Type="BG-BIN" Name="ce_divider_1to256.bin"/>
+  <File Type="BITSTR-RBT" Name="ce_divider_1to256.rbt"/>
+  <File Type="BITSTR-NKY" Name="ce_divider_1to256.nky"/>
+  <File Type="BITSTR-BMM" Name="ce_divider_1to256_bd.bmm"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="ce_divider_1to256_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-MMI" Name="ce_divider_1to256.mmi"/>
+  <File Type="BITSTR-SYSDEF" Name="ce_divider_1to256.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="ce_divider_1to256.ltx"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="OPT-DRC" Name="ce_divider_1to256_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="ce_divider_1to256.hwdef"/>
+  <File Type="PLACE-IO" Name="ce_divider_1to256_io_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="ce_divider_1to256_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="ce_divider_1to256_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="ce_divider_1to256_control_sets_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="ce_divider_1to256_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-DRC" Name="ce_divider_1to256_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="ce_divider_1to256_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="ce_divider_1to256_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="ce_divider_1to256_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="ce_divider_1to256_route_status.pb"/>
+  <File Type="ROUTE-DCP" Name="ce_divider_1to256_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="ce_divider_1to256_routed_error.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="ce_divider_1to256_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="ce_divider_1to256_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="ce_divider_1to256_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="ce_divider_1to256_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW" Name="ce_divider_1to256_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="ce_divider_1to256_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="ce_divider_1to256_bus_skew_routed.rpx"/>
+  <File Type="OPT-DCP" Name="ce_divider_1to256_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="ce_divider_1to256_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="ce_divider_1to256_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="ce_divider_1to256_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="ce_divider_1to256_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="ce_divider_1to256_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="ce_divider_1to256_postroute_physopt_bb.dcp"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="ce_divider_1to256_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="ce_divider_1to256_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="ce_divider_1to256_methodology_drc_routed.rpx"/>
+  <File Type="PDI-FILE" Name="ce_divider_1to256.pdi"/>
+  <File Type="RCFI_FILE" Name="ce_divider_1to256.rcfi"/>
+  <File Type="CFI_FILE" Name="ce_divider_1to256.cfi"/>
+  <File Type="RNPI_FILE" Name="ce_divider_1to256.rnpi"/>
+  <File Type="NPI_FILE" Name="ce_divider_1to256.npi"/>
+  <File Type="RBD_FILE" Name="ce_divider_1to256.rbd"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/ce_divider_1to256.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="ce_divider_1to256"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+</GenRun>

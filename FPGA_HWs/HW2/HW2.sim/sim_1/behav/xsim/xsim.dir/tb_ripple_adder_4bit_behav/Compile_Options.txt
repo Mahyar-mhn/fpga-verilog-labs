@@ -1,0 +1,1 @@
+-wto "d9d34e2c67124b99ade356e827c1c85c" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_ripple_adder_4bit_behav" "xil_defaultlib.tb_ripple_adder_4bit" "xil_defaultlib.glbl" -log "elaborate.log" 

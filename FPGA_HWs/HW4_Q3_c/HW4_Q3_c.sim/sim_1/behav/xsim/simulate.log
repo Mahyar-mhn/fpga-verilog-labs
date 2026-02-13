@@ -1,0 +1,74 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+=================================================================
+Q2.5 Adder + Absolute Error Testbench
+LSB = 1/32 = 0.03125
+=================================================================
+--------------------------------------------------------------------------------
+CASE: dd (1.50 + 0.75)
+a: real_in=1.500000  -> Q2.5=0x30 (48)  -> real_q=1.500000
+b: real_in=0.750000  -> Q2.5=0x18 (24)  -> real_q=0.750000
+HW  sum_q25       = 0x48 (72)  -> 2.250000
+IDEAL rounded_q25  = 0x48 (72)  -> 2.250000
+abs_error_q25 (LSB)= 0 (0x0)  -> 0.000000
+PASS: abs_error matches testbench model.
+--------------------------------------------------------------------------------
+CASE: s (1.25 + -0.50)
+a: real_in=1.250000  -> Q2.5=0x28 (40)  -> real_q=1.250000
+b: real_in=-0.500000  -> Q2.5=0xf0 (-16)  -> real_q=-0.500000
+HW  sum_q25       = 0x18 (24)  -> 0.750000
+IDEAL rounded_q25  = 0x18 (24)  -> 0.750000
+abs_error_q25 (LSB)= 0 (0x0)  -> 0.000000
+PASS: abs_error matches testbench model.
+--------------------------------------------------------------------------------
+CASE:  (-1.25 + -0.75)
+a: real_in=-1.250000  -> Q2.5=0xd8 (-40)  -> real_q=-1.250000
+b: real_in=-0.750000  -> Q2.5=0xe8 (-24)  -> real_q=-0.750000
+HW  sum_q25       = 0xc0 (-64)  -> -2.000000
+IDEAL rounded_q25  = 0xbf (-65)  -> -2.031250
+abs_error_q25 (LSB)= 1 (0x1)  -> 0.031250
+PASS: abs_error matches testbench model.
+--------------------------------------------------------------------------------
+CASE: t below half-LSB
+a: real_in=0.031250  -> Q2.5=0x1 (1)  -> real_q=0.031250
+b: real_in=0.015600  -> Q2.5=0x0 (0)  -> real_q=0.000000
+HW  sum_q25       = 0x1 (1)  -> 0.031250
+IDEAL rounded_q25  = 0x1 (1)  -> 0.031250
+abs_error_q25 (LSB)= 0 (0x0)  -> 0.000000
+PASS: abs_error matches testbench model.
+--------------------------------------------------------------------------------
+CASE: t above half-LSB
+a: real_in=0.031250  -> Q2.5=0x1 (1)  -> real_q=0.031250
+b: real_in=0.015700  -> Q2.5=0x1 (1)  -> real_q=0.031250
+HW  sum_q25       = 0x2 (2)  -> 0.062500
+IDEAL rounded_q25  = 0x2 (2)  -> 0.062500
+abs_error_q25 (LSB)= 0 (0x0)  -> 0.000000
+PASS: abs_error matches testbench model.
+--------------------------------------------------------------------------------
+CASE: ) quantizes to 0
+a: real_in=0.000525  -> Q2.5=0x0 (0)  -> real_q=0.000000
+b: real_in=0.000000  -> Q2.5=0x0 (0)  -> real_q=0.000000
+HW  sum_q25       = 0x0 (0)  -> 0.000000
+IDEAL rounded_q25  = 0x0 (0)  -> 0.000000
+abs_error_q25 (LSB)= 0 (0x0)  -> 0.000000
+PASS: abs_error matches testbench model.
+--------------------------------------------------------------------------------
+CASE: le (3.90 + 1.00)
+a: real_in=3.900000  -> Q2.5=0x7d (125)  -> real_q=3.906250
+b: real_in=1.000000  -> Q2.5=0x20 (32)  -> real_q=1.000000
+HW  sum_q25       = 0x9d (-99)  -> -3.093750
+IDEAL rounded_q25  = 0x9d (-99)  -> -3.093750
+abs_error_q25 (LSB)= 0 (0x0)  -> 0.000000
+PASS: abs_error matches testbench model.
+--------------------------------------------------------------------------------
+CASE:  (-3.90 + -1.00)
+a: real_in=-3.900000  -> Q2.5=0x83 (-125)  -> real_q=-3.906250
+b: real_in=-1.000000  -> Q2.5=0xe0 (-32)  -> real_q=-1.000000
+HW  sum_q25       = 0x63 (99)  -> 3.093750
+IDEAL rounded_q25  = 0x62 (98)  -> 3.062500
+abs_error_q25 (LSB)= 1 (0x1)  -> 0.031250
+PASS: abs_error matches testbench model.
+=================================================================
+Testbench complete.
+=================================================================
+$finish called at time : 28 ns : File "D:/FPGA/FPGA_HWs/HW4_Q3_c/HW4_Q3_c.srcs/sim_1/new/tb_q25_add_abs_error.v" Line 158

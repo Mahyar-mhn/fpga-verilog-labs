@@ -1,0 +1,139 @@
+
+================================================================================
+CORDIC ACCURACY ANALYSIS AND ITERATION OPTIMIZATION
+================================================================================
+
+================================================================================
+FINDING OPTIMAL ITERATION COUNT
+Mode: CIRCULAR
+Target Error: 0.001 (0.1%)
+================================================================================
+
+Iterations:  1  |  Error: 0.2070922852  |  
+Iterations:  2  |  Error: 0.1837768555  |  
+Iterations:  3  |  Error: 0.0368041992  |  
+Iterations:  4  |  Error: 0.0718994141  |  
+Iterations:  5  |  Error: 0.0164184570  |  
+Iterations:  6  |  Error: 0.0106201172  |  
+Iterations:  7  |  Error: 0.0028686523  |  
+Iterations:  8  |  Error: 0.0039062500  |  
+Iterations:  9  |  Error: 0.0005493164  |  ✓ TARGET REACHED
+Iterations: 10  |  Error: 0.0010986328  |  
+Iterations: 11  |  Error: 0.0003051758  |  
+Iterations: 12  |  Error: 0.0000610352  |  
+Iterations: 13  |  Error: 0.0001244986  |  
+Iterations: 14  |  Error: 0.0001244986  |  
+Iterations: 15  |  Error: 0.0001244986  |  
+Iterations: 16  |  Error: 0.0001244986  |  
+Iterations: 17  |  Error: 0.0001244986  |  
+Iterations: 18  |  Error: 0.0001244986  |  
+Iterations: 19  |  Error: 0.0001244986  |  
+Iterations: 20  |  Error: 0.0001244986  |  
+Iterations: 21  |  Error: 0.0001244986  |  
+Iterations: 22  |  Error: 0.0001244986  |  
+Iterations: 23  |  Error: 0.0001244986  |  
+Iterations: 24  |  Error: 0.0001244986  |  
+Iterations: 25  |  Error: 0.0001244986  |  
+
+================================================================================
+RECOMMENDATION: Use 9 iterations for 0.1% error
+================================================================================
+
+
+================================================================================
+FINDING OPTIMAL ITERATION COUNT
+Mode: LINEAR
+Target Error: 0.001 (0.1%)
+================================================================================
+
+Iterations:  1  |  Error: 0.2500000000  |  
+Iterations:  2  |  Error: 0.0000000000  |  ✓ TARGET REACHED
+Iterations:  3  |  Error: 0.1250000000  |  
+Iterations:  4  |  Error: 0.0625000000  |  
+Iterations:  5  |  Error: 0.0312500000  |  
+Iterations:  6  |  Error: 0.0156250000  |  
+Iterations:  7  |  Error: 0.0078125000  |  
+Iterations:  8  |  Error: 0.0039062500  |  
+Iterations:  9  |  Error: 0.0019531250  |  
+Iterations: 10  |  Error: 0.0009765625  |  
+Iterations: 11  |  Error: 0.0004882812  |  
+Iterations: 12  |  Error: 0.0002441406  |  
+Iterations: 13  |  Error: 0.0001220703  |  
+Iterations: 14  |  Error: 0.0000610352  |  
+Iterations: 15  |  Error: 0.0000610352  |  
+Iterations: 16  |  Error: 0.0000610352  |  
+Iterations: 17  |  Error: 0.0000610352  |  
+Iterations: 18  |  Error: 0.0000610352  |  
+Iterations: 19  |  Error: 0.0000610352  |  
+Iterations: 20  |  Error: 0.0000610352  |  
+Iterations: 21  |  Error: 0.0000610352  |  
+Iterations: 22  |  Error: 0.0000610352  |  
+Iterations: 23  |  Error: 0.0000610352  |  
+Iterations: 24  |  Error: 0.0000610352  |  
+Iterations: 25  |  Error: 0.0000610352  |  
+
+================================================================================
+RECOMMENDATION: Use 2 iterations for 0.1% error
+================================================================================
+
+
+================================================================================
+TESTING WITH RECOMMENDED ITERATIONS
+================================================================================
+
+================================================================================
+CIRCULAR MODE TEST (Iterations: 9)
+K factor: 1.6467560702
+Fixed-point format: Q2.14
+================================================================================
+Angle                  Expected        CORDIC Result           Error
+--------------------------------------------------------------------------------
+0°         cos=1.000000  cos=0.999939  err=  0.00006104
+           sin=0.000000  sin=0.003235  err=  0.00323486
+
+30°        cos=0.866025  cos=0.865662  err=  0.00036378
+           sin=0.500000  sin=0.500549  err=  0.00054932
+
+45°        cos=0.707107  cos=0.709412  err=  0.00230484
+           sin=0.707107  sin=0.704834  err=  0.00227280
+
+60°        cos=0.500000  cos=0.500549  err=  0.00054932
+           sin=0.866025  sin=0.865662  err=  0.00036378
+
+90°        cos=0.000000  cos=0.003235  err=  0.00323486
+           sin=1.000000  sin=0.999939  err=  0.00006104
+
+120°       cos=-0.500000  cos=-0.167542  err=  0.33245850
+           sin=0.866025  sin=0.985596  err=  0.11957030
+
+135°       cos=-0.707107  cos=-0.167542  err=  0.53956528
+           sin=0.707107  sin=0.985596  err=  0.27848892
+
+150°       cos=-0.866025  cos=-0.167542  err=  0.69848390
+           sin=0.500000  sin=0.985596  err=  0.48559570
+
+
+================================================================================
+LINEAR MODE TEST (Iterations: 2)
+Fixed-point format: Q2.14
+================================================================================
+Operation              Expected   CORDIC Result           Error
+--------------------------------------------------------------------------------
+0.5 × 1.5              0.750000        0.750000      0.00000000
+1.0 × 1.0              1.000000        1.500000      0.50000000
+0.25 × 2.0             0.500000        0.375000      0.12500000
+0.75 × 0.5             0.375000        0.375000      0.00000000
+
+Generating accuracy analysis plots...
+
+Plot saved as 'cordic_accuracy_analysis.png'
+
+================================================================================
+SUMMARY AND RECOMMENDATIONS
+================================================================================
+Word Length: 16 bits
+Format: Q2.14
+Recommended Iterations (Circular): 9
+Recommended Iterations (Linear): 2
+Target Accuracy: 0.1% (0.001)
+================================================================================

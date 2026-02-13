@@ -1,0 +1,1 @@
+-wto "f0d8583002854d1a992e3fefd2e736eb" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_cordic_multimode_behav" "xil_defaultlib.tb_cordic_multimode" "xil_defaultlib.glbl" -log "elaborate.log" 

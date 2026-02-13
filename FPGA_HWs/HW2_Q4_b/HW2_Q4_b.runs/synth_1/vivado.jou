@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Fri Dec 26 21:58:47 2025
+# Process ID: 12456
+# Current directory: C:/Users/beta/OneDrive/Desktop/HW2_Q4_b/HW2_Q4_b.runs/synth_1
+# Command line: vivado.exe -log fir_high_throughput.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fir_high_throughput.tcl
+# Log file: C:/Users/beta/OneDrive/Desktop/HW2_Q4_b/HW2_Q4_b.runs/synth_1/fir_high_throughput.vds
+# Journal file: C:/Users/beta/OneDrive/Desktop/HW2_Q4_b/HW2_Q4_b.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source fir_high_throughput.tcl -notrace

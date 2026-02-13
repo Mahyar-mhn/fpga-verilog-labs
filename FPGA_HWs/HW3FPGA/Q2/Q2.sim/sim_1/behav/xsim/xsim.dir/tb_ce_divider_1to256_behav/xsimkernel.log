@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_ce_divider_1to256_behav/xsimk.exe -simmode gui -wdb tb_ce_divider_1to256_behav.wdb -simrunnum 0 -socket 11714
+Design successfully loaded
+Design Loading Memory Usage: 8580 KB (Peak: 8580 KB)
+Design Loading CPU Usage: 30 ms
+Simulation completed
+Simulation Memory Usage: 9296 KB (Peak: 9296 KB)
+Simulation CPU Usage: 46 ms

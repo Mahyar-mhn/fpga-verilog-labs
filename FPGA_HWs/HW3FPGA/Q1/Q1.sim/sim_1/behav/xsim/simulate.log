@@ -1,0 +1,45 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+
+Sending value = 3 (width = 4 bits)
+  bit 0 = 1, REM = 1
+  bit 1 = 1, REM = 0
+  bit 2 = 0, REM = 0
+  bit 3 = 0, REM = 0
+  ==> RESULT: divisible by 3
+
+Sending value = 5 (width = 4 bits)
+  bit 0 = 1, REM = 1
+  bit 1 = 0, REM = 1
+  bit 2 = 1, REM = 1
+  bit 3 = 0, REM = 1
+  ==> RESULT: NOT divisible by 3
+
+Sending value = 6 (width = 4 bits)
+  bit 0 = 0, REM = 0
+  bit 1 = 1, REM = 1
+  bit 2 = 1, REM = 0
+  bit 3 = 0, REM = 0
+  ==> RESULT: divisible by 3
+
+Sending value = 7 (width = 4 bits)
+  bit 0 = 1, REM = 1
+  bit 1 = 1, REM = 0
+  bit 2 = 1, REM = 1
+  bit 3 = 0, REM = 1
+  ==> RESULT: NOT divisible by 3
+
+Sending value = 12 (width = 4 bits)
+  bit 0 = 0, REM = 0
+  bit 1 = 0, REM = 0
+  bit 2 = 1, REM = 1
+  bit 3 = 1, REM = 0
+  ==> RESULT: divisible by 3
+
+Sending value = 13 (width = 4 bits)
+  bit 0 = 1, REM = 1
+  bit 1 = 0, REM = 1
+  bit 2 = 1, REM = 1
+  bit 3 = 1, REM = 1
+  ==> RESULT: NOT divisible by 3
+$finish called at time : 485 ns : File "D:/FPGA/FPGA_HWs/HW3FPGA/Q1/Q1.srcs/sim_1/new/tb_div_by_3_lsb_mealy.v" Line 83

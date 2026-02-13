@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_partb_up_counter_4bit_jk_behav/xsimk.exe -simmode gui -wdb tb_partb_up_counter_4bit_jk_behav.wdb -simrunnum 0 -socket 8419
+Design successfully loaded
+Design Loading Memory Usage: 8584 KB (Peak: 8584 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 9596 KB (Peak: 9596 KB)
+Simulation CPU Usage: 15 ms

@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Q3.srcs/sources_1/new/fifo_two_stacks.v" \
+"../../../../Q3.srcs/sources_1/new/stacks.v" \
+"../../../../Q3.srcs/sim_1/new/tb_fifo_two_stacks.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

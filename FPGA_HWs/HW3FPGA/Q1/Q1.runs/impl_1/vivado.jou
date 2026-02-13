@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Jan  1 14:36:00 2026
+# Process ID: 59388
+# Current directory: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q1/Q1.runs/impl_1
+# Command line: vivado.exe -log div_by_3_lsb_mealy.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source div_by_3_lsb_mealy.tcl -notrace
+# Log file: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q1/Q1.runs/impl_1/div_by_3_lsb_mealy.vdi
+# Journal file: C:/Users/beta/OneDrive/Desktop/HW3FPGA/Q1/Q1.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source div_by_3_lsb_mealy.tcl -notrace

@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/FPGA/FPGA_HWs/HW4_Q2/HW4_Q2.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,,,,,,,
+D:/FPGA/FPGA_HWs/HW4_Q2/HW4_Q2.srcs/sim_1/new/tb_galois_lfsr_16bit.v,1770797526,verilog,,,,tb_galois_lfsr_16bit,,,,,,,,
+D:/FPGA/FPGA_HWs/HW4_Q2/HW4_Q2.srcs/sources_1/new/galois_lfsr_16bit.v,1770909856,verilog,,D:/FPGA/FPGA_HWs/HW4_Q2/HW4_Q2.srcs/sim_1/new/tb_galois_lfsr_16bit.v,,galois_lfsr_16bit,,,,,,,,

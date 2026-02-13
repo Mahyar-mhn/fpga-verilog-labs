@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../HW2_Q4_c.srcs/sources_1/new/fir_low_area.v" \
+"../../../../HW2_Q4_c.srcs/sim_1/new/tb_fir_low_area.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

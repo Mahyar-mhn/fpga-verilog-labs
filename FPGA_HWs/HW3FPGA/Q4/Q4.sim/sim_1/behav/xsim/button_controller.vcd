@@ -1,0 +1,473 @@
+$date
+   Thu Feb 12 16:59:39 2026
+$end
+$version
+  2020.2
+$end
+$timescale
+  1ps
+$end
+$scope module tb_ButtonController $end
+$var reg 1 ! clk $end
+$var reg 1 " rst_n $end
+$var reg 1 # button_raw $end
+$var wire 1 $ appliance_on $end
+$var wire 1 % error_flag $end
+$var wire 2 & state_out [1:0] $end
+$var reg 64 ' state_name [63:0] $end
+$var parameter 32 ( CLK_PERIOD [31:0] $end
+$var parameter 32 ) CLK_FREQ [31:0] $end
+$var parameter 32 * DEBOUNCE_TIME_MS [31:0] $end
+$var parameter 32 + ACTIVE_CYCLES [31:0] $end
+$scope module dut $end
+$var wire 1 , clk $end
+$var wire 1 - rst_n $end
+$var wire 1 . button_raw $end
+$var reg 1 / appliance_on $end
+$var reg 1 0 error_flag $end
+$var reg 2 1 state_out [1:0] $end
+$var reg 2 2 current_state [1:0] $end
+$var reg 2 3 next_state [1:0] $end
+$var reg 1 4 button_sync1 $end
+$var reg 1 5 button_sync2 $end
+$var reg 16 6 debounce_counter [15:0] $end
+$var reg 1 7 button_debounced $end
+$var reg 1 8 button_prev $end
+$var reg 1 9 button_pressed $end
+$var reg 4 : active_counter [3:0] $end
+$var wire 1 ; active_timer_done $end
+$var parameter 32 < CLK_FREQ [31:0] $end
+$var parameter 32 = DEBOUNCE_TIME_MS [31:0] $end
+$var parameter 32 > ACTIVE_CYCLES [31:0] $end
+$var parameter 2 ? RESET [1:0] $end
+$var parameter 2 @ IDLE [1:0] $end
+$var parameter 2 A ACTIVE [1:0] $end
+$var parameter 2 B ERROR [1:0] $end
+$var parameter 32 C DEBOUNCE_COUNT [31:0] $end
+$var parameter 32 D COUNTER_WIDTH [31:0] $end
+$upscope $end
+$scope task press_button_with_bounce $end
+$var integer 32 E bounce_cycles $end
+$var integer 32 F i $end
+$upscope $end
+$scope task release_button_with_bounce $end
+$var integer 32 G bounce_cycles $end
+$var integer 32 H i $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+0#
+0$
+0%
+b0 &
+b101001001000101010100110100010101010100 '
+b10100 (
+b10111110101111000010000000 )
+b1 *
+b1010 +
+0,
+0-
+0.
+0/
+00
+b0 1
+b0 2
+b1 3
+04
+05
+b0 6
+07
+08
+09
+b0 :
+0;
+b10111110101111000010000000 <
+b1 =
+b1010 >
+b0 ?
+b1 @
+b10 A
+b11 B
+b1100001101010000 C
+b10000 D
+bx E
+bx F
+bx G
+bx H
+$end
+#10000
+1!
+1,
+#20000
+0!
+0,
+#30000
+1!
+1,
+#40000
+0!
+0,
+#50000
+1!
+1,
+#60000
+0!
+0,
+#70000
+1!
+1,
+#80000
+0!
+0,
+#90000
+1!
+1,
+#100000
+0!
+1"
+0,
+1-
+#110000
+1!
+1,
+b1 2
+#120000
+0!
+0,
+#130000
+1!
+b1 &
+b1001001010001000100110001000101 '
+1,
+b1 1
+#140000
+0!
+0,
+#150000
+1!
+1,
+#160000
+0!
+0,
+#170000
+1!
+1,
+#180000
+0!
+0,
+#190000
+1!
+1,
+#200000
+0!
+0#
+0,
+b1010 E
+b0 F
+#210000
+1!
+1,
+#220000
+0!
+0,
+#230000
+1!
+1,
+#240000
+0!
+1#
+0,
+1.
+b1 F
+#250000
+1!
+1,
+14
+#260000
+0!
+0,
+#270000
+1!
+1,
+15
+#280000
+0!
+1#
+0,
+b10 F
+#290000
+1!
+1,
+b1 6
+#300000
+0!
+0,
+#310000
+1!
+1,
+b10 6
+#320000
+0!
+1#
+0,
+b11 F
+#330000
+1!
+1,
+b11 6
+#340000
+0!
+0,
+#350000
+1!
+1,
+b100 6
+#360000
+0!
+1#
+0,
+b100 F
+#370000
+1!
+1,
+b101 6
+#380000
+0!
+0,
+#390000
+1!
+1,
+b110 6
+#400000
+0!
+1#
+0,
+b101 F
+#410000
+1!
+1,
+b111 6
+#420000
+0!
+0,
+#430000
+1!
+1,
+b1000 6
+#440000
+0!
+1#
+0,
+b110 F
+#450000
+1!
+1,
+b1001 6
+#460000
+0!
+0,
+#470000
+1!
+1,
+b1010 6
+#480000
+0!
+0#
+0,
+0.
+b111 F
+#490000
+1!
+1,
+04
+b1011 6
+#500000
+0!
+0,
+#510000
+1!
+1,
+05
+b1100 6
+#520000
+0!
+1#
+0,
+1.
+b1000 F
+#530000
+1!
+1,
+14
+b0 6
+#540000
+0!
+0,
+#550000
+1!
+1,
+15
+#560000
+0!
+1#
+0,
+b1001 F
+#570000
+1!
+1,
+b1 6
+#580000
+0!
+0,
+#590000
+1!
+1,
+b10 6
+#600000
+0!
+0,
+b1010 F
+#610000
+1!
+1,
+b11 6
+#620000
+0!
+0,
+#630000
+1!
+1,
+b100 6
+#640000
+0!
+0,
+#650000
+1!
+1,
+b101 6
+#660000
+0!
+0,
+#670000
+1!
+1,
+b110 6
+#680000
+0!
+0,
+#690000
+1!
+1,
+b111 6
+#700000
+0!
+0,
+#710000
+1!
+1,
+b1000 6
+#720000
+0!
+0,
+#730000
+1!
+1,
+b1001 6
+#740000
+0!
+0,
+#750000
+1!
+1,
+b1010 6
+#760000
+0!
+0,
+#770000
+1!
+1,
+b1011 6
+#780000
+0!
+0,
+#790000
+1!
+1,
+b1100 6
+#800000
+0!
+0,
+#810000
+1!
+1,
+b1101 6
+#820000
+0!
+0,
+#830000
+1!
+1,
+b1110 6
+#840000
+0!
+0,
+#850000
+1!
+1,
+b1111 6
+#860000
+0!
+0,
+#870000
+1!
+1,
+b10000 6
+#880000
+0!
+0,
+#890000
+1!
+1,
+b10001 6
+#900000
+0!
+0,
+#910000
+1!
+1,
+b10010 6
+#920000
+0!
+0,
+#930000
+1!
+1,
+b10011 6
+#940000
+0!
+0,
+#950000
+1!
+1,
+b10100 6
+#960000
+0!
+0,
+#970000
+1!
+1,
+b10101 6
+#980000
+0!
+0,
+#990000
+1!
+1,
+b10110 6
+#1000000
+0!
+0,

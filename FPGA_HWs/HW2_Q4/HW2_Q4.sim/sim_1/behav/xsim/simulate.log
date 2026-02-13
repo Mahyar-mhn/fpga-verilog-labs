@@ -1,0 +1,19 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+t=5000 rst=1  x=0  x1=x  x2=x | prod_a=0 prod_b=x prod_c=x | y=x
+t=15000 rst=1  x=0  x1=0  x2=0 | prod_a=0 prod_b=0 prod_c=0 | y=0
+t=25000 rst=0  x=1  x1=0  x2=0 | prod_a=3 prod_b=0 prod_c=0 | y=3
+t=35000 rst=0  x=2  x1=1  x2=0 | prod_a=6 prod_b=2 prod_c=0 | y=8
+t=45000 rst=0  x=3  x1=2  x2=1 | prod_a=9 prod_b=4 prod_c=1 | y=14
+t=55000 rst=0  x=4  x1=3  x2=2 | prod_a=12 prod_b=6 prod_c=2 | y=20
+t=65000 rst=0  x=0  x1=4  x2=3 | prod_a=0 prod_b=8 prod_c=3 | y=11
+t=75000 rst=0  x=-1  x1=0  x2=4 | prod_a=-3 prod_b=0 prod_c=4 | y=1
+t=85000 rst=0  x=2  x1=-1  x2=0 | prod_a=6 prod_b=-2 prod_c=0 | y=4
+t=95000 rst=0  x=1  x1=2  x2=-1 | prod_a=3 prod_b=4 prod_c=-1 | y=6
+t=105000 rst=0  x=5  x1=1  x2=2 | prod_a=15 prod_b=2 prod_c=2 | y=19
+t=115000 rst=0  x=-2  x1=5  x2=1 | prod_a=-6 prod_b=10 prod_c=1 | y=5
+t=125000 rst=0  x=-2  x1=-2  x2=5 | prod_a=-6 prod_b=-4 prod_c=5 | y=-5
+t=135000 rst=0  x=-2  x1=-2  x2=-2 | prod_a=-6 prod_b=-4 prod_c=-2 | y=-12
+t=145000 rst=0  x=-2  x1=-2  x2=-2 | prod_a=-6 prod_b=-4 prod_c=-2 | y=-12
+t=155000 rst=0  x=-2  x1=-2  x2=-2 | prod_a=-6 prod_b=-4 prod_c=-2 | y=-12
+$finish called at time : 160 ns : File "C:/Users/beta/OneDrive/Desktop/HW2_Q4/HW2_Q4.srcs/sim_1/new/tb_fir_part_a.v" Line 73

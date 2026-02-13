@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Fri Dec 26 21:27:05 2025
+# Process ID: 7732
+# Current directory: C:/Users/beta/OneDrive/Desktop/HW2_Q4_a/HW2_Q4_a.runs/synth_1
+# Command line: vivado.exe -log fir_low_latency.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fir_low_latency.tcl
+# Log file: C:/Users/beta/OneDrive/Desktop/HW2_Q4_a/HW2_Q4_a.runs/synth_1/fir_low_latency.vds
+# Journal file: C:/Users/beta/OneDrive/Desktop/HW2_Q4_a/HW2_Q4_a.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source fir_low_latency.tcl -notrace

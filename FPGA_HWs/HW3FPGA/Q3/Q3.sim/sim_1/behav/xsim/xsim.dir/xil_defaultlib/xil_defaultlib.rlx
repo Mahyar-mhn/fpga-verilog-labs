@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/FPGA/FPGA_HWs/HW3FPGA/Q3/Q3.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,,,,,,,
+D:/FPGA/FPGA_HWs/HW3FPGA/Q3/Q3.srcs/sim_1/new/tb_FIFO_TwoStack.v,1770883551,verilog,,,,tb_FIFO_TwoStack,,,,,,,,
+D:/FPGA/FPGA_HWs/HW3FPGA/Q3/Q3.srcs/sources_1/new/FIFO_TwoStack.v,1770883344,verilog,,D:/FPGA/FPGA_HWs/HW3FPGA/Q3/Q3.srcs/sources_1/new/Stack.v,,FIFO_TwoStack,,,,,,,,
+D:/FPGA/FPGA_HWs/HW3FPGA/Q3/Q3.srcs/sources_1/new/Stack.v,1770883211,verilog,,D:/FPGA/FPGA_HWs/HW3FPGA/Q3/Q3.srcs/sim_1/new/tb_FIFO_TwoStack.v,,Stack,,,,,,,,

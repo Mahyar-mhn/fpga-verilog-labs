@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Q2_b.srcs/sources_1/new/adjustable_speed_counter.v" \
+"../../../../Q2_b.srcs/sources_1/new/ce_divider_1to256.v" \
+"../../../../Q2_b.srcs/sim_1/new/tb_adjustable_speed_counter.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

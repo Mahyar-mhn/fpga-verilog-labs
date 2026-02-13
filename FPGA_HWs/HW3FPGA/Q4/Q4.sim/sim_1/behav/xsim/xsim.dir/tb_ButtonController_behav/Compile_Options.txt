@@ -1,0 +1,1 @@
+-wto "7a7a6df598d440efb07f101e32bb8eaf" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_ButtonController_behav" "xil_defaultlib.tb_ButtonController" "xil_defaultlib.glbl" -log "elaborate.log" 

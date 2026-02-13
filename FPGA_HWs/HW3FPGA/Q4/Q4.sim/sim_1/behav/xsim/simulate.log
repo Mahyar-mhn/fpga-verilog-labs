@@ -1,0 +1,13 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+ time   rst_n btn_raw | state app err
+                   0   0     0   |  00    0   0
+               50000   1     0   |  00    0   0
+[70000] OK  : r reset release, FSM is in RESET | state_out=00
+               70000   1     0   |  01    0   0
+[90000] OK  : utomatically transitions to IDLE | state_out=01
+[90000] INFO: Pressing button (ideal)
+               90000   1     1   |  01    0   0
+              210000   1     1   |  10    1   0
+              250000   1     0   |  10    1   0
+              410000   1     0   |  01    0   0

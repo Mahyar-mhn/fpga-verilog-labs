@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/FPGA/FPGA_HWs/HW3FPGA/Q1/Q1.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,,,,,,,
+D:/FPGA/FPGA_HWs/HW3FPGA/Q1/Q1.srcs/sim_1/new/tb_div_by_3_lsb_mealy.v,1770881191,verilog,,,,tb_div_by_3_lsb_mealy,,,,,,,,
+D:/FPGA/FPGA_HWs/HW3FPGA/Q1/Q1.srcs/sources_1/new/div_by_3_lsb_mealy.v,1767265329,verilog,,D:/FPGA/FPGA_HWs/HW3FPGA/Q1/Q1.srcs/sim_1/new/tb_div_by_3_lsb_mealy.v,,div_by_3_lsb_mealy,,,,,,,,

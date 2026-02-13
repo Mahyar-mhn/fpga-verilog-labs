@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_q25_add_abs_error_behav/xsimk.exe -simmode gui -wdb tb_q25_add_abs_error_behav.wdb -simrunnum 0 -socket 12696
+Design successfully loaded
+Design Loading Memory Usage: 8580 KB (Peak: 8580 KB)
+Design Loading CPU Usage: 31 ms
+Simulation completed
+Simulation Memory Usage: 9448 KB (Peak: 9448 KB)
+Simulation CPU Usage: 61 ms

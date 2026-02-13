@@ -1,0 +1,570 @@
+$date
+   Thu Feb 12 11:32:36 2026
+$end
+$version
+  2020.2
+$end
+$timescale
+  1ps
+$end
+$scope module tb_FIFO_TwoStack $end
+$var reg 1 ! clk $end
+$var reg 1 " rst_n $end
+$var reg 1 # wr_en $end
+$var reg 1 $ rd_en $end
+$var reg 8 % data_in [7:0] $end
+$var wire 8 & data_out [7:0] $end
+$var wire 1 ' empty $end
+$var wire 1 ( full $end
+$var wire 4 ) count [3:0] $end
+$var parameter 32 * DATA_WIDTH [31:0] $end
+$var parameter 32 + DEPTH [31:0] $end
+$var parameter 32 , CLK_PERIOD [31:0] $end
+$scope module dut $end
+$var wire 1 - clk $end
+$var wire 1 . rst_n $end
+$var wire 1 / wr_en $end
+$var wire 1 0 rd_en $end
+$var wire 8 1 data_in [7:0] $end
+$var reg 8 2 data_out [7:0] $end
+$var wire 1 ' empty $end
+$var wire 1 ( full $end
+$var wire 4 ) count [3:0] $end
+$var reg 1 3 push_a $end
+$var reg 1 4 pop_a $end
+$var reg 1 5 push_b $end
+$var reg 1 6 pop_b $end
+$var wire 8 7 data_out_a [7:0] $end
+$var wire 8 8 data_out_b [7:0] $end
+$var wire 1 9 empty_a $end
+$var wire 1 : full_a $end
+$var wire 1 ; empty_b $end
+$var wire 1 < full_b $end
+$var wire 4 = count_a [3:0] $end
+$var wire 4 > count_b [3:0] $end
+$var reg 1 ? rd_pending $end
+$var reg 4 @ remaining [3:0] $end
+$var reg 3 A state [2:0] $end
+$var reg 3 B next_state [2:0] $end
+$var parameter 32 C DATA_WIDTH [31:0] $end
+$var parameter 32 D DEPTH [31:0] $end
+$var parameter 32 E ADDR_WIDTH [31:0] $end
+$var parameter 3 F S_IDLE [2:0] $end
+$var parameter 3 G S_XFER_POP [2:0] $end
+$var parameter 3 H S_XFER_PUSH [2:0] $end
+$var parameter 3 I S_READ_POP [2:0] $end
+$var parameter 3 J S_READ_OUT [2:0] $end
+$scope module StackA $end
+$var wire 1 - clk $end
+$var wire 1 . rst_n $end
+$var wire 1 K push $end
+$var wire 1 L pop $end
+$var wire 8 1 data_in [7:0] $end
+$var reg 8 M data_out [7:0] $end
+$var wire 1 9 empty $end
+$var wire 1 : full $end
+$var wire 4 = count [3:0] $end
+$var reg 4 N sp [3:0] $end
+$var parameter 32 O DATA_WIDTH [31:0] $end
+$var parameter 32 P DEPTH [31:0] $end
+$var parameter 32 Q ADDR_WIDTH [31:0] $end
+$upscope $end
+$scope module StackB $end
+$var wire 1 - clk $end
+$var wire 1 . rst_n $end
+$var wire 1 R push $end
+$var wire 1 S pop $end
+$var wire 8 7 data_in [7:0] $end
+$var reg 8 T data_out [7:0] $end
+$var wire 1 ; empty $end
+$var wire 1 < full $end
+$var wire 4 > count [3:0] $end
+$var reg 4 U sp [3:0] $end
+$var parameter 32 V DATA_WIDTH [31:0] $end
+$var parameter 32 W DEPTH [31:0] $end
+$var parameter 32 X ADDR_WIDTH [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+0#
+0$
+b0 %
+b0 &
+1'
+0(
+b0 )
+b1000 *
+b1000 +
+b1010 ,
+0-
+0.
+0/
+00
+b0 1
+b0 2
+03
+04
+05
+06
+b0 7
+b0 8
+19
+0:
+1;
+0<
+b0 =
+b0 >
+0?
+b0 @
+b0 A
+b0 B
+b1000 C
+b1000 D
+b11 E
+b0 F
+b1 G
+b10 H
+b11 I
+b100 J
+0K
+0L
+b0 M
+b0 N
+b1000 O
+b1000 P
+b11 Q
+0R
+0S
+b0 T
+b0 U
+b1000 V
+b1000 W
+b11 X
+$end
+#5000
+1!
+1-
+#10000
+0!
+0-
+#15000
+1!
+1-
+#20000
+0!
+1"
+0-
+1.
+#25000
+1!
+1-
+#30000
+0!
+0-
+#35000
+1!
+1#
+b1 %
+1-
+1/
+b1 1
+13
+1K
+#40000
+0!
+0-
+#45000
+1!
+b10 %
+0'
+0(
+b1 )
+1-
+b10 1
+13
+09
+b1 =
+b1 N
+#50000
+0!
+0-
+#55000
+1!
+b11 %
+0'
+0(
+b10 )
+1-
+b11 1
+09
+b10 =
+b10 N
+#60000
+0!
+0-
+#65000
+1!
+b100 %
+0'
+0(
+b11 )
+1-
+b100 1
+09
+b11 =
+b11 N
+#70000
+0!
+0-
+#75000
+1!
+b101 %
+0'
+0(
+b100 )
+1-
+b101 1
+09
+b100 =
+b100 N
+#80000
+0!
+0-
+#85000
+1!
+0#
+0'
+0(
+b101 )
+1-
+0/
+03
+09
+b101 =
+0K
+b101 N
+#90000
+0!
+0-
+#95000
+1!
+1-
+b101 7
+b101 M
+#100000
+0!
+0-
+#105000
+1!
+1$
+1-
+10
+1?
+b101 @
+b1 B
+#110000
+0!
+0-
+#115000
+1!
+0$
+1-
+00
+14
+b1 A
+b10 B
+1L
+#120000
+0!
+0-
+#125000
+1!
+0'
+0(
+b100 )
+1-
+04
+15
+09
+b100 =
+b10 A
+b1 B
+0L
+b100 N
+1R
+#130000
+0!
+0-
+#135000
+1!
+1$
+0'
+0(
+b101 )
+1-
+10
+14
+05
+0;
+0<
+b1 >
+b100 @
+b1 A
+b10 B
+1L
+0R
+b1 U
+#140000
+0!
+0-
+#145000
+1!
+0$
+0'
+0(
+b100 )
+1-
+00
+04
+15
+b101 8
+09
+b11 =
+b10 A
+b1 B
+0L
+b11 N
+1R
+b101 T
+#150000
+0!
+0-
+#155000
+1!
+0'
+0(
+b101 )
+1-
+14
+05
+b100 7
+0;
+0<
+b10 >
+b11 @
+b1 A
+b10 B
+1L
+b100 M
+0R
+b10 U
+#160000
+0!
+0-
+#165000
+1!
+1$
+0'
+0(
+b100 )
+1-
+10
+04
+15
+09
+b10 =
+b10 A
+b1 B
+0L
+b10 N
+1R
+#170000
+0!
+0-
+#175000
+1!
+0$
+0'
+0(
+b101 )
+1-
+00
+14
+05
+b11 7
+0;
+0<
+b11 >
+b10 @
+b1 A
+b10 B
+1L
+b11 M
+0R
+b11 U
+#180000
+0!
+0-
+#185000
+1!
+0'
+0(
+b100 )
+1-
+04
+15
+b100 8
+09
+b1 =
+b10 A
+b1 B
+0L
+b1 N
+1R
+b100 T
+#190000
+0!
+0-
+#195000
+1!
+1$
+0'
+0(
+b101 )
+1-
+10
+14
+05
+b10 7
+0;
+0<
+b100 >
+b1 @
+b1 A
+b10 B
+1L
+b10 M
+0R
+b100 U
+#200000
+0!
+0-
+#205000
+1!
+0$
+0'
+0(
+b100 )
+1-
+00
+04
+15
+b11 8
+19
+b0 =
+b10 A
+b11 B
+0L
+b0 N
+1R
+b11 T
+#210000
+0!
+0-
+#215000
+1!
+0'
+0(
+b101 )
+1-
+05
+16
+0;
+0<
+b101 >
+b0 @
+b11 A
+b100 B
+0R
+1S
+b101 U
+#220000
+0!
+0-
+#225000
+1!
+1$
+0'
+0(
+b100 )
+1-
+10
+06
+b10 8
+0;
+0<
+b100 >
+b100 A
+b0 B
+0S
+b10 T
+b100 U
+#230000
+0!
+0-
+#235000
+1!
+0$
+b10 &
+1-
+00
+b10 2
+b11 8
+0?
+b0 A
+b0 B
+b11 T
+#240000
+0!
+0-
+#245000
+1!
+1-
+#250000
+0!
+0-
+#255000
+1!
+1-
+#260000
+0!
+0-
+#265000
+1!
+1-
+#270000
+0!
+0-
+#275000
+1!
+1-
+#280000
+0!
+0-
+#285000
+1!
+1-
+#290000
+0!
+0-
+#295000
+1!
+1-
+#300000
+0!
+0-
